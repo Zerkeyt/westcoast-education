@@ -1,0 +1,175 @@
+
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mina sidor — Westcoast Education</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="account">
+    <template id="header-slot"></template>
+    <main id="main" tabindex="-1"></main>
+    <template id="footer-slot"></template>
+    <template id="page-template">
+      <section class="page-intro">
+        <p class="eyebrow">DITT NÄSTA STEG BÖRJAR HÄR</p>
+        <h1>Välkommen till Westcoast.</h1>
+        <p>Logga in för att boka kurser och fortsätta ditt lärande.</p>
+      </section>
+      <section class="section account-layout">
+        <div class="form-panel">
+          <h2>Logga in</h2>
+          <p>Har du redan ett konto? Välkommen tillbaka.</p>
+          <form id="login-form">
+            <label>
+              Logga in som
+              <select name="role">
+                <option value="customer">Studerande</option>
+                <option value="admin">Administratör</option>
+              </select>
+            </label>
+            <label
+              >E-postadress<input name="email" type="email" autocomplete="email" required
+            /></label>
+            <label id="admin-password-field" hidden>
+              Lösenord
+              <input name="password" type="password" autocomplete="current-password" disabled />
+            </label>
+            <p class="form-error" role="alert"></p>
+            <button class="button button-dark">Logga in ↗</button>
+          </form>
+        </div>
+        <div class="form-panel">
+          <h2>Skapa ett konto</h2>
+          <p>Samla dina bokningar och kurser på ett ställe.</p>
+          <form id="register-form">
+            <p class="form-error" role="alert"></p>
+            <button class="button button-dark">Skapa konto ↗</button>
+          </form>
+        </div>
+      </section>
+    </template>
+    <template id="admin-account-template">
+      <section class="page-intro">
+        <p class="eyebrow">ADMINISTRATÖR</p>
+        <h1>Välkommen tillbaka.</h1>
+        <p data-text="adminName"></p>
+        <div class="account-actions">
+          <a class="text-link" href="pages/account.html">Till mina kurser ↗</a
+          ><button type="button" class="text-button" data-admin-logout>
+            Logga ut som administratör ↗
+          </button>
+        </div>
+      </section>
+      <section class="section">
+        <div class="form-panel">
+          <h2>Din administration</h2>
+          <p>Hantera kursutbudet, se bokade deltagare och följ kursbeslut.</p>
+          <div class="account-actions">
+            <a class="button button-dark" href="pages/admin.html">Kurser & deltagare ↗</a
+            ><a class="text-link" href="pages/operations.html">Kurskontroll ↗</a>
+          </div>
+        </div>
+      </section>
+    </template>
+    <template id="account-template">
+      <section class="page-intro">
+        <p class="eyebrow">MINA SIDOR</p>
+        <h1 data-text="greeting"></h1>
+        <p>Här börjar nästa kapitel i ditt lärande.</p>
+        <div class="account-actions">
+          <button class="text-button" id="logout">Logga ut ↗</button>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-heading">
+          <h2>Dina bokade kurser</h2>
+          <span data-text="bookings"></span>
+        </div>
+        <div id="account-bookings"></div>
+      </section>
+      <section class="section account-library">
+        <div class="section-heading">
+          <h2>Ditt on-demand-bibliotek</h2>
+          <a class="text-link" href="pages/on-demand.html">Upptäck fler kurser ↗</a>
+        </div>
+        <div id="subscription-summary"></div>
+        <div class="course-grid" id="account-library"></div>
+        <h2 class="history-title">Köphistorik</h2>
+        <div id="purchase-history"></div>
+        <h2 class="history-title">Transaktioner</h2>
+        <p class="small-text">
+          Positiva belopp är debiteringar, negativa belopp är återbetalningar.
+        </p>
+        <div id="account-transactions"></div>
+      </section>
+    </template>
+    <template id="booking-list-template"><div class="bookings-list"></div></template>
+    <template id="booking-record-template">
+      <article class="booking-record">
+        <div class="booking-row">
+          <img alt="" />
+          <div>
+            <p class="eyebrow" data-text="formatNumber"></p>
+            <h3><a data-text="title"></a></h3>
+            <p data-text="dateDays"></p>
+          </div>
+          <div>
+            <strong data-text="price"></strong><span class="badge" data-text="status"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+    <template id="empty-bookings-template"
+      ><div class="empty-state">
+        <h3>Din första kurs väntar.</h3>
+        <p>När du bokar en kurs hittar du den här.</p>
+        <a class="button button-dark" href="pages/courses.html">Hitta din kurs ↗</a>
+      </div></template
+    >
+    <template id="cancellation-template"
+      ><div class="cancellation-options">
+        <h3>Välj vad som passar dig</h3>
+        <p>
+          Kursen är inställd. Välj återbetalning eller en annan kurs. En eventuell prisskillnad
+          regleras vid ombokning.
+        </p>
+        <form class="settlement-form">
+          <label>Återbetalning eller ny kurs<select name="replacement"></select></label>
+          <p class="form-error" role="alert"></p>
+          <button class="button button-dark">Bekräfta ditt val ↗</button>
+        </form>
+      </div></template
+    >
+    <template id="subscription-summary-template"
+      ><div class="subscription-banner">
+        <div>
+          <h3 data-text="title"></h3>
+          <p data-text="description"></p>
+        </div>
+        <button id="cancel-subscription" class="text-button">Säg upp prenumerationen</button>
+      </div></template
+    >
+    <template id="no-subscription-template"
+      ><p>
+        <a class="text-link" href="pages/membership.html"
+          >Få tillgång till hela biblioteket med en prenumeration ↗</a
+        >
+      </p></template
+    >
+    <template id="empty-library-template"
+      ><p>Här visas dina köpta kurser och kurser som ingår i en aktiv prenumeration.</p></template
+    >
+    <template id="purchase-list-template"><ul class="purchase-history"></ul></template>
+    <template id="purchase-template"
+      ><li><a data-text="title"></a><span data-text="datePrice"></span></li
+    ></template>
+    <template id="empty-purchases-template"
+      ><p>Du har ännu inte köpt någon separat on-demand-kurs.</p></template
+    >
+  </body>
+</html>

@@ -1,0 +1,91 @@
+
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ditt lärande — Westcoast Education</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="learn">
+    <template id="header-slot"></template>
+    <main id="main" tabindex="-1"></main>
+    <template id="footer-slot"></template>
+    <template id="page-template">
+      <section class="section">
+        <a href="pages/on-demand.html" class="text-link">← Alla on-demand-kurser</a>
+        <div class="detail-layout">
+          <div>
+            <p class="eyebrow" data-text="category"></p>
+            <h1 data-text="title"></h1>
+            <p class="lead" data-text="description"></p>
+            <p class="small-text">
+              Engelskt tal, svensk sammanfattning och praktiska övningar. Första lektionen är öppen
+              för alla.
+            </p>
+            <p id="lesson-progress" role="status"></p>
+            <div class="lessons"></div>
+          </div>
+          <aside class="booking-panel">
+            <p class="eyebrow">LÄR I DIN EGEN TAKT</p>
+            <h2 data-text="accessTitle"></h2>
+            <p data-text="accessDescription"></p>
+            <div id="purchase-actions"></div>
+          </aside>
+        </div>
+      </section>
+    </template>
+    <template id="lesson-template"
+      ><article class="lesson">
+        <span class="eyebrow" data-text="label"></span>
+        <h2 data-text="title"></h2></article
+    ></template>
+    <template id="lesson-content-template">
+      <!-- Webbläsarens inbyggda ljudspelare spelar upp den färdiga WAV-filen.
+           JavaScript sätter source.src till lektionens audio-fält, men skapar inte talet.
+           controls visar spela/pausa, tidslinje och volym; preload="none" undviker förhandsladdning. -->
+      <audio controls preload="none">
+        <source type="audio/wav" />
+        Din webbläsare stöder inte ljuduppspelning.
+      </audio>
+      <details>
+        <summary>Läs sammanfattning och övning</summary>
+        <p data-text="text"></p>
+        <p><strong>Prova själv:</strong> <span data-text="exercise"></span></p>
+        <details>
+          <summary>Fullständig engelsk transkription</summary>
+          <p lang="en" data-text="narration"></p>
+        </details>
+      </details>
+    </template>
+    <template id="complete-lesson-template"
+      ><button class="text-button complete-lesson">Markera som klar</button></template
+    >
+    <template id="locked-lesson-template"
+      ><p class="locked-lesson">
+        Köp kursen eller prenumerera för att låsa upp den här lektionen.
+      </p></template
+    >
+    <template id="owned-course-template"
+      ><a href="pages/account.html" class="button button-dark full-width"
+        >Till ditt bibliotek ↗</a
+      ></template
+    >
+    <template id="purchase-form-template"
+      ><form id="purchase-form">
+        <p class="form-error" role="alert"></p>
+        <button class="button button-dark full-width" data-text="label"></button></form
+    ></template>
+    <template id="purchase-login-template"
+      ><a id="purchase-login" class="button button-dark full-width"
+        >Logga in för att köpa ↗</a
+      ></template
+    >
+    <template id="purchase-subscription-template"
+      ><a class="text-link spaced-link" href="pages/membership.html" data-text="label"></a
+    ></template>
+  </body>
+</html>

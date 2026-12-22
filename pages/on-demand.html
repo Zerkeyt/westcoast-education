@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>On-demand — Westcoast Education</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="on-demand">
+    <template id="header-slot"></template>
+    <main id="main" tabindex="-1"></main>
+    <template id="footer-slot"></template>
+    <template id="page-template">
+      <section class="page-intro">
+        <p class="eyebrow">DITT TEMPO. DIN NYFIKENHET.</p>
+        <h1>Kunskap när det passar dig.</h1>
+        <p>
+          Korta inspelade ljudkurser med svensk lästext och praktiska övningar. Prova första
+          lektionen gratis.
+        </p>
+      </section>
+      <section class="section">
+        <div class="subscription-banner">
+          <div>
+            <p class="eyebrow">ETT BIBLIOTEK AV MÖJLIGHETER</p>
+            <h2>Alla kurser. En prenumeration.</h2>
+            <p data-text="subscriptionPrice"></p>
+          </div>
+          <a id="membership-link" class="button button-dark" href="pages/membership.html"></a>
+        </div>
+        <form id="on-demand-filter" class="filters" role="search">
+          <label
+            >Sök on-demand<input
+              type="search"
+              name="query"
+              placeholder="Vad vill du lära dig?" /></label
+          ><label
+            >Ämnesområde<select name="category">
+              <option value="">Alla ämnen</option>
+            </select></label
+          >
+        </form>
+        <p id="on-demand-count" role="status" class="result-count"></p>
+        <div id="on-demand-results"></div>
+      </section>
+    </template>
+    <template id="course-group-template"
+      ><section class="course-group">
+        <h2 data-text="category"></h2>
+        <div class="course-grid"></div></section
+    ></template>
+    <template id="empty-recorded-template"
+      ><p class="empty-state">Inga kurser matchar din sökning.</p></template
+    >
+  </body>
+</html>

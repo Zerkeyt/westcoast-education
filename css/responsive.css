@@ -1,0 +1,268 @@
+
+@media (min-width: 1500px) {
+  .hero-art {
+    min-height: 565px;
+  }
+  .hero h1 {
+    font-size: 72px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .site-header nav {
+    gap: 15px;
+    font-size: 12px;
+  }
+  .hero {
+    gap: 30px;
+  }
+  .hero-art {
+    min-height: 500px;
+  }
+  .hero-actions {
+    gap: 15px;
+  }
+  .art-caption {
+    font-size: 30px;
+    left: 24px;
+  }
+  .floating-label {
+    right: 15px;
+    padding: 12px;
+  }
+  .art-sun {
+    left: 20%;
+    width: 170px;
+    height: 170px;
+  }
+  .course-grid {
+    gap: 22px;
+  }
+  .card-bottom {
+    flex-wrap: wrap;
+  }
+  .detail-layout {
+    gap: 30px;
+  }
+  .admin-layout {
+    gap: 25px;
+  }
+  .editorial {
+    margin-left: 5%;
+    margin-right: 5%;
+    gap: 30px;
+    padding: 35px;
+  }
+  .value-strip {
+    margin: 0 5%;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    flex-wrap: wrap;
+    padding: 20px 5%;
+    gap: 20px;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  .brand-symbol {
+    font-size: 27px;
+  }
+  .brand-subtitle {
+    font-size: 8px;
+    letter-spacing: 4.2px;
+  }
+  .site-header nav {
+    order: 3;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+  }
+  .account-link {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 35px;
+    gap: 35px;
+  }
+  .hero h1 {
+    font-size: clamp(43px, 8.5vw, 65px);
+  }
+  .hero-description {
+    max-width: 520px;
+  }
+  .hero-art {
+    min-height: 430px;
+  }
+  .art-sun {
+    left: 45%;
+    top: 40px;
+  }
+  .art-orbit {
+    left: 28%;
+    top: -30px;
+  }
+  .orbit-two {
+    left: 20%;
+    top: -70px;
+  }
+  .art-caption {
+    font-size: 36px;
+  }
+  .hero-proof {
+    margin-top: 28px;
+  }
+  .hero-actions {
+    gap: 20px;
+  }
+  .value-strip {
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px 0;
+  }
+  .section {
+    padding: 45px 5%;
+  }
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 20px;
+  }
+  .editorial {
+    grid-template-columns: 1fr;
+    margin-bottom: 45px;
+    padding: 30px;
+    gap: 5px;
+  }
+  .editorial h2 {
+    font-size: 29px;
+  }
+  .site-footer {
+    padding: 35px 5%;
+  }
+  .footer-content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+  }
+  .footer-intro {
+    grid-column: 1 / -1;
+  }
+  .filters {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .search-field {
+    grid-column: 1/-1;
+  }
+  .page-intro {
+    padding: 40px 5% 30px;
+  }
+  .detail-layout,
+  .account-layout,
+  .admin-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .booking-panel {
+    position: static;
+  }
+  .booking-row {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .booking-row img {
+    width: 85px;
+  }
+  .booking-row h3 {
+    font-size: 19px;
+  }
+  .booking-row > div:last-child {
+    margin-left: 0;
+    text-align: left;
+  }
+  .form-panel {
+    padding: 25px;
+  }
+  .stats {
+    gap: 15px;
+  }
+  .stats strong {
+    font-size: 34px;
+  }
+  .stats span {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-grid,
+  .filters {
+    grid-template-columns: 1fr;
+  }
+  .hero-art {
+    min-height: 390px;
+  }
+  .art-caption {
+    font-size: 32px;
+  }
+  .art-sun {
+    width: 150px;
+    height: 150px;
+    left: 40%;
+  }
+  .floating-label {
+    bottom: 47px;
+    font-size: 12px;
+  }
+  .hero-actions > span {
+    font-size: 11px;
+  }
+  .hero-actions .button {
+    gap: 15px;
+  }
+  .hero-proof {
+    font-size: 10px;
+    gap: 12px;
+  }
+  .proof-stars {
+    font-size: 12px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .search-field {
+    grid-column: auto;
+  }
+  .page-intro h1 {
+    font-size: 37px;
+  }
+  .booking-row > div:nth-child(2) {
+    flex: 1;
+    min-width: 160px;
+  }
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+  .participant-list li {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

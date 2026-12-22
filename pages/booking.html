@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boka kurs — Westcoast Education</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="booking">
+    <template id="header-slot"></template>
+    <main id="main" tabindex="-1"></main>
+    <template id="footer-slot"></template>
+    <template id="page-template">
+      <section class="page-intro">
+        <p class="eyebrow">ETT STEG NÄRMARE</p>
+        <h1>Boka din plats.</h1>
+        <p>Kontrollera dina uppgifter och välj hur du vill delta.</p>
+      </section>
+      <section class="section detail-layout">
+        <div class="form-panel">
+          <form id="booking-form">
+            <label>Studieform<select name="format"></select></label>
+            <p class="small-text">Din bokning sparas under Mina kurser.</p>
+            <p class="form-error" role="alert"></p>
+            <button class="button button-dark full-width">Bekräfta bokning ↗</button>
+          </form>
+        </div>
+        <aside class="booking-panel">
+          <p class="eyebrow">DIN KURS</p>
+          <h2 data-text="title"></h2>
+          <div id="booking-facts"></div>
+          <p class="price" data-text="price"></p>
+        </aside>
+      </section>
+    </template>
+    <template id="booking-login-template"
+      ><section class="section empty-state">
+        <p class="eyebrow">SNART ÄR DIN PLATS BOKAD</p>
+        <h1>Först behöver du ett konto.</h1>
+        <p data-text="message"></p>
+        <a id="booking-login" class="button button-dark">Fortsätt till inloggning ↗</a>
+      </section></template
+    >
+    <template id="booking-unavailable-template"
+      ><section class="section empty-state">
+        <h1>Det här kurstillfället går inte att boka.</h1>
+        <p>Se din tidigare bokning under Mina kurser eller välj en annan kurs.</p>
+        <a href="pages/account.html" class="button button-dark">Mina kurser ↗</a>
+      </section></template
+    >
+  </body>
+</html>

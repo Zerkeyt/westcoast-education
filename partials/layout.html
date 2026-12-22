@@ -1,0 +1,55 @@
+
+<template id="site-header-template">
+  <a class="skip-link" href="#main">Hoppa till innehållet</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Westcoast Education, startsida"
+      ><span class="brand-symbol" aria-hidden="true">w.</span
+      ><span>westcoast<span class="brand-subtitle">EDUCATION</span></span></a
+    >
+    <nav aria-label="Huvudmeny">
+      <a href="pages/courses.html" data-page-link="courses">Våra kurser</a>
+      <a href="pages/on-demand.html" data-page-link="on-demand">On-demand</a>
+      <a href="pages/about.html" data-page-link="about">Om oss</a>
+      <a href="pages/admin.html" data-page-link="admin">Administration</a>
+    </nav>
+    <a class="account-link" id="account-link" href="pages/account.html">Logga in ↗</a>
+  </header>
+</template>
+
+<template id="site-footer-template">
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-intro">
+        <a class="footer-brand" href="index.html">Westcoast education.</a>
+        <p>Kunskap som tar dig vidare.</p>
+        <p>
+          Utveckla dina färdigheter inom IT och design med engagerade lärare. I Göteborg, på distans
+          och i din egen takt.
+        </p>
+      </div>
+      <nav class="footer-links" aria-label="Länkar i sidfoten">
+        <h2>Upptäck Westcoast</h2>
+        <a href="pages/courses.html">Våra kurser ↗</a>
+        <a href="pages/on-demand.html">On-demand ↗</a>
+        <a href="pages/about.html">Om oss ↗</a>
+        <a href="pages/account.html">Mina kurser ↗</a>
+      </nav>
+      <div class="footer-contact">
+        <h2>Kontakta oss</h2>
+        <p>Har du frågor om våra utbildningar?<br />Vi hjälper dig att hitta rätt nästa steg.</p>
+        <address>
+          <a href="tel:+46102225588">Telefon: 010-222 55 88</a>
+          <a href="mailto:kontakt@westcoast.se">E-post: kontakt@westcoast.se</a>
+          <span>Göteborg & online</span>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>
+        © <span id="copyright-year">2026</span> Westcoast Education. Alla rättigheter förbehållna.
+      </p>
+      <p>Från västkusten. Framåt.</p>
+    </div>
+  </footer>
+  <div id="notification" class="notification" role="status" hidden></div>
+</template>

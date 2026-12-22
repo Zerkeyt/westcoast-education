@@ -1,0 +1,83 @@
+
+<template id="course-card-template">
+  <article class="course-card">
+    <a class="card-image" tabindex="-1" aria-hidden="true">
+      <img alt="" loading="lazy" />
+      <span class="image-label" data-text="label"></span><span class="image-arrow">↗</span>
+    </a>
+    <div class="card-meta">
+      <span data-text="category"></span><span data-text="duration"></span>
+    </div>
+    <h3><a data-text="title"></a></h3>
+    <p class="card-description" data-text="description"></p>
+    <div class="card-formats"></div>
+    <div class="card-bottom"></div>
+  </article>
+</template>
+<template id="card-format-template"><span></span></template>
+<template id="scheduled-card-bottom-template">
+  <span>Från <strong data-text="price"></strong></span><span data-text="date"></span>
+</template>
+<template id="recorded-card-bottom-template">
+  <strong data-text="price"></strong><a class="text-link" data-text="action"></a>
+</template>
+<template id="detail-list-template"><dl></dl></template>
+<template id="detail-row-template"
+  ><div>
+    <dt data-text="label"></dt>
+    <dd data-text="value"></dd></div
+></template>
+<template id="topic-template"><li></li></template>
+
+<template id="customer-fields-template">
+  <label>Kundnamn<input name="name" autocomplete="name" required maxlength="100" /></label>
+  <label
+    >Faktureringsadress<textarea
+      name="address"
+      autocomplete="street-address"
+      required
+      maxlength="300"
+      placeholder="Gatuadress, postnummer och ort"
+    ></textarea>
+  </label>
+  <label
+    >E-postadress<input name="email" type="email" autocomplete="email" required maxlength="150"
+  /></label>
+  <label
+    >Mobilnummer<input
+      name="phone"
+      type="tel"
+      autocomplete="tel"
+      required
+      minlength="6"
+      maxlength="25"
+  /></label>
+</template>
+
+<template id="transaction-list-template"><ul class="purchase-history"></ul></template>
+<template id="transaction-row-template">
+  <li>
+    <div data-text="label"></div>
+    <small data-text="details"></small><strong data-text="amount"></strong>
+  </li>
+</template>
+<template id="empty-transactions-template"><p>Inga transaktioner ännu.</p></template>
+
+<template id="not-found-template">
+  <section class="section empty-state">
+    <p class="eyebrow">404</p>
+    <h1>Här var det tomt.</h1>
+    <p>Sidan eller kursen kunde inte hittas.</p>
+    <a class="button button-dark" href="pages/courses.html">Till kursutbudet ↗</a>
+  </section>
+</template>
+<template id="unavailable-course-template">
+  <section class="section empty-state">
+    <p class="eyebrow" data-text="number"></p>
+    <h1 data-text="title"></h1>
+    <p data-text="message"></p>
+    <p data-text="date"></p>
+    <a class="button button-dark" href="pages/account.html">Mina kurser ↗</a
+    ><a class="text-link spaced-link" href="pages/courses.html">Se aktuella kurser ↗</a>
+  </section>
+</template>

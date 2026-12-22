@@ -1,0 +1,59 @@
+
+<!doctype html>
+<html lang="sv">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prenumeration — Westcoast Education</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body data-page="membership">
+    <template id="header-slot"></template>
+    <main id="main" tabindex="-1"></main>
+    <template id="footer-slot"></template>
+    <template id="page-template">
+      <section class="page-intro">
+        <p class="eyebrow">FORTSÄTT VARA NYFIKEN</p>
+        <h1>Mer kunskap, varje månad.</h1>
+        <p data-text="description"></p>
+      </section>
+      <section class="section membership-layout">
+        <div>
+          <h2>Ett medlemskap. Hela biblioteket.</h2>
+          <ul class="topic-list">
+            <li>Alla inspelade ljudlektioner och tillhörande övningar</li>
+            <li>Lär i webbläsaren, på dator eller mobil</li>
+            <li>Spara dina framsteg under Mina kurser</li>
+            <li>Säg upp när du vill — tillgången gäller perioden ut</li>
+          </ul>
+        </div>
+        <aside class="booking-panel">
+          <p class="price"><span data-text="price"></span> <small>/ månad</small></p>
+          <p class="small-text">
+            Prenumerationen förnyas varje månad. Hantera eller avsluta den under Mina kurser.
+          </p>
+          <div id="membership-action"></div>
+        </aside>
+      </section>
+    </template>
+    <template id="membership-manage-template"
+      ><a href="pages/account.html" class="button button-dark full-width"
+        >Hantera din prenumeration ↗</a
+      ></template
+    >
+    <template id="membership-login-template"
+      ><a href="pages/account.html?membership=1" class="button button-dark full-width"
+        >Logga in för att prenumerera ↗</a
+      ></template
+    >
+    <template id="membership-form-template"
+      ><form id="subscription-form">
+        <p class="form-error" role="alert"></p>
+        <button class="button button-dark full-width">Starta prenumeration ↗</button>
+      </form></template
+    >
+  </body>
+</html>
